@@ -8,11 +8,11 @@
 ============================================================================================================
     -->
    
-    <file_definition type="one_file" name="<OUTDIR>/@expname@_@freq@" sync_freq="1d" min_digits="4">
+    <file_definition type="one_file" name="<OUTDIR>/@expname@_@freq@" sync_freq="1mo" min_digits="4">
     
       <file_group id="1mo" output_freq="1mo"  output_level="10" enabled=".TRUE.">  <!-- 1mo files -->
 
-        <file id="file41" name_suffix="_bioscalar" split_freq="1y"  description="pisces sms variables" >
+        <file id="file41" name_suffix="_BIO_scalar" split_freq="1y"  description="pisces sms variables" >
           <field field_ref="tdenit"   name="tdenit"    unit="TgN/yr" operation="instant" > tdenit * 14. * 86400. * 365. / 1e12 </field>
           <field field_ref="tnfix"    name="tnfix"     unit="TgN/yr" operation="instant" > tnfix * 14. * 86400. * 365. / 1e12 </field>
           <field field_ref="tcflx"    name="tcflx"     unit="PgC/yr" operation="instant" > tcflx * -1. * 12. * 86400. * 365. / 1e15 </field>

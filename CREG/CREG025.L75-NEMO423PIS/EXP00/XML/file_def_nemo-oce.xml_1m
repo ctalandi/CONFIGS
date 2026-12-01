@@ -8,14 +8,14 @@
 ============================================================================================================
     -->
     
-    <file_definition type="one_file" name="<OUTDIR>/@expname@_@freq@" sync_freq="5d" min_digits="4">
+    <file_definition type="one_file" name="<OUTDIR>/@expname@_@freq@" sync_freq="1mo" min_digits="4">
     
       <file_group id="2h" output_freq="2h"  output_level="10" enabled=".TRUE."/> <!-- 2h files -->
       <file_group id="3h" output_freq="3h"  output_level="10" enabled=".TRUE."/> <!-- 3h files -->     
       <file_group id="4h" output_freq="4h"  output_level="10" enabled=".TRUE."/> <!-- 4h files -->
       <file_group id="6h" output_freq="6h"  output_level="10" enabled=".TRUE."/> <!-- 6h files -->
 
-      <file_group id="1mo_OCE_scalar" output_freq="1mo" output_level="10" enabled=".FALSE."> <!-- 5d files -->
+      <file_group id="1mo" output_freq="1mo" output_level="10" enabled=".TRUE."> <!-- 5d files -->
         <file id="file18" name_suffix="_OCE_scalar" split_freq="1y" description="scalar variables" >
           <field field_ref="sshtot"        name="sshtot"       long_name="global mean ssh"               />
 
