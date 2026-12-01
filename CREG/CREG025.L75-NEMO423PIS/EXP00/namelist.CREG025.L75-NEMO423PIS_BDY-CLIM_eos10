@@ -127,10 +127,10 @@
    !___________!_________________________!___________________!___________!_____________!________!___________!__________________!__________!_______________!
    !           !  file name              ! frequency (hours) ! variable  ! time interp.!  clim  ! 'yearly'/ ! weights filename ! rotation ! land/sea mask !
    !           !                         !  (if <0  months)  !   name    !   (logical) !  (T/F) ! 'monthly' !                  ! pairing  !    filename   !
-   sn_tem_ini  = 'woa09_temperature_monthly_1deg_t_an_CMA_drowned_Ex_L75' ,    -12     ,  't_an'   ,    .true.   , .true. , 'yearly'   , 'reshape_WOA09_REG1toCREG025_bilin.nc'  ,   ''    ,    ''
-   sn_sal_ini  = 'woa09_salinity_monthly_1deg_s_an_CMA_drowned_Ex_L75'    ,    -12     ,  's_an'   ,    .true.   , .true. , 'yearly'   , 'reshape_WOA09_REG1toCREG025_bilin.nc'  ,   ''    ,    ''
-   sn_tem_dmp  = 'woa09_temperature_monthly_1deg_t_an_CMA_drowned_Ex_L75' ,    -12     ,  't_an'   ,    .true.   , .true. , 'yearly'   , 'reshape_WOA09_REG1toCREG025_bilin.nc'  ,   ''    ,    ''
-   sn_sal_dmp  = 'woa09_salinity_monthly_1deg_s_an_CMA_drowned_Ex_L75'    ,    -12     ,  's_an'   ,    .true.   , .true. , 'yearly'   , 'reshape_WOA09_REG1toCREG025_bilin.nc'  ,   ''    ,    ''
+   sn_tem_ini  = 'woa09_ConTem_monthly_1deg_CT_CMA_drowned_Ex_L75_SM5'   ,      -1     ,  'CT'  ,  .true.   , .true. , 'yearly'   , 'reshape_WOA09_REG1toCREG025_bilin.nc'  ,   ''    ,    ''
+   sn_sal_ini  = 'woa09_SalAbs_monthly_1deg_SA_CMA_drowned_Ex_L75_SM5'   ,      -1     ,  'SA'  ,  .true.   , .true. , 'yearly'   , 'reshape_WOA09_REG1toCREG025_bilin.nc'  ,   ''    ,    ''
+   sn_tem_dmp  = 'woa09_ConTem_monthly_1deg_CT_CMA_drowned_Ex_L75_SM5'   ,      -1     ,  'CT'  ,  .true.   , .true. , 'yearly'   , 'reshape_WOA09_REG1toCREG025_bilin.nc'  ,   ''    ,    ''
+   sn_sal_dmp  = 'woa09_SalAbs_monthly_1deg_SA_CMA_drowned_Ex_L75_SM5'   ,      -1     ,  'SA'  ,  .true.   , .true. , 'yearly'   , 'reshape_WOA09_REG1toCREG025_bilin.nc'  ,   ''    ,    ''
 /
 !-----------------------------------------------------------------------
 &namwad        !   Wetting and Drying (WaD)                             (default: OFF)
@@ -470,9 +470,9 @@
    !___________!_________________________!___________________!___________!_____________!________!___________!__________________!__________!_______________!
    !           !  file name              ! frequency (hours) ! variable  ! time interp.!  clim  ! 'yearly'/ ! weights filename ! rotation ! land/sea mask !
    !           !                         !  (if <0  months)  !   name    !   (logical) !  (T/F) ! 'monthly' !                  ! pairing  !    filename   !
-   sn_sst      = 'woa09_sst01-12_monthly_1deg_t_an_CMA_drowned_Ex_L75'  ,        -12   ,  't_an'    ,    .true.    , .true. , 'yearly'   , 'SST_reshape_WOA09_REG1toCREG025_bilin.nc'       , ''       , ''
-   sn_sss      = 'woa09_sss01-12_monthly_1deg_s_an_CMA_drowned_Ex_L75'  ,        -12   ,  's_an'    ,    .true.    , .true. , 'yearly'   , 'SSS_reshape_WOA09_REG1toCREG025_bilin.nc'       , ''       , ''
-   sn_coast    = 'dist_coast_CREG025_ct20190401'                        ,         0    , 'Tcoast'   ,    .false.   , .true. , 'yearly'   ,  ''      , '', ''
+   sn_sst      = 'woa09_CTsst01-12_monthly_1deg_CT_CMA_drowned_Ex_L75_SM5'  ,   -1     ,   'CT'    ,    .true.    , .true. , 'yearly'   , 'SST_reshape_WOA09_REG1toCREG025_bilin.nc'       , ''       , ''
+   sn_sss      = 'woa09_SAsss01-12_monthly_1deg_SA_CMA_drowned_Ex_L75_SM5'  ,   -1     ,   'SA'    ,    .true.    , .true. , 'yearly'   , 'SSS_reshape_WOA09_REG1toCREG025_bilin.nc'       , ''       , ''
+   sn_coast    = 'dist_coast_CREG025_ct20190401'                        ,         0    , 'Tcoast'  ,    .false.   , .true. , 'yearly'   ,  ''      , '', ''
    ln_sssr_flt = .true.    ! use filtering of SSS model for sss restoring
    nn_shap_iter   =  100   ! number of iteration of the shapiro filter
    ln_sssr_msk = .true.    ! use a mask near the coast
