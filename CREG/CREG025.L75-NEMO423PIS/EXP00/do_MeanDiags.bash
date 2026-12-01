@@ -27,7 +27,6 @@ for freq in `echo 1m 5d`; do
 	echo
 done 
 
-exit
 
 # Compute the mean fields
 ##################################################################
