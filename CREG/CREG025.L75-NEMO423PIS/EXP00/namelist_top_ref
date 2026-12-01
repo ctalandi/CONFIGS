@@ -78,29 +78,6 @@
    rn_age_kill_rate  = -0.000138888  !  = -1/7200 recip of relaxation timescale (s) for  age tracer shallower than age_depth
 /
 !-----------------------------------------------------------------------
-&namtrc_dta      !    Initialisation from data input file
-!-----------------------------------------------------------------------
-!                !  file name        ! frequency (hours) ! variable  ! time interp. !  clim  ! 'yearly'/ ! weights  ! rotation ! land/sea mask !
-!                !                   !  (if <0  months)  !   name    !   (logical)  !  (T/F) ! 'monthly' ! filename ! pairing  ! filename      !
-   sn_trcdta(1)  = 'FREEBIORYS2V4-CREG025.L75_dic_1m_y1993'  ,  -12   ,  'dic'  ,    .false.   , .true. , 'yearly'  , ''       , ''   , ''
-   sn_trcdta(2)  = 'FREEBIORYS2V4-CREG025.L75_alk_1m_y1993'  ,  -12   ,  'alk'  ,    .false.   , .true. , 'yearly'  , ''       , ''   , ''
-   sn_trcdta(3)  = 'FREEBIORYS2V4-CREG025.L75_o2_1m_y1993'   ,  -12   ,  'o2'   ,    .false.   , .true. , 'yearly'  , ''       , ''   , ''
-   sn_trcdta(5)  = 'FREEBIORYS2V4-CREG025.L75_po4_1m_y1993'  ,  -12   ,  'po4'  ,    .false.   , .true. , 'yearly'  , ''       , ''   , ''
-   sn_trcdta(7)  = 'FREEBIORYS2V4-CREG025.L75_si_1m_y1993'   ,  -12   ,  'si'   ,    .false.   , .true. , 'yearly'  , ''       , ''   , ''
-   sn_trcdta(10) = 'FREEBIORYS2V4-CREG025.L75_doc_1m_y1993'  ,  -12   ,  'doc'  ,    .false.   , .true. , 'yearly'  , ''       , ''   , ''
-   sn_trcdta(14) = 'FREEBIORYS2V4-CREG025.L75_fe_1m_y1993'   ,  -12   ,  'fe'   ,    .false.   , .true. , 'yearly'  , ''       , ''   , ''
-   sn_trcdta(23) = 'FREEBIORYS2V4-CREG025.L75_no3_1m_y1993'  ,  -12   ,  'no3'  ,    .false.   , .true. , 'yearly'  , ''       , ''   , ''
-   rn_trfac(1)   =   1.028e-06   !  multiplicative factor
-   rn_trfac(2)   =   1.028e-06   !  -      -      -     -
-   rn_trfac(3)   =   1.0e-06     !  -      -      -     -
-   rn_trfac(5)   = 117.0e-06     !  -      -      -     -
-   rn_trfac(7)   =   1.0e-06     !  -      -      -     -
-   rn_trfac(10)  =   1.0e-06     !  -      -      -     -
-   rn_trfac(14)  =   1.0e-06     !  -      -      -     -
-   rn_trfac(23)  =   7.3125e-06  !  -      -      -     -
-   cn_dir        =  './'     !  root directory for the location of the data files
-/
-!-----------------------------------------------------------------------
 &namtrc_adv      !   advection scheme for passive tracer                (default: NO selection)
 !-----------------------------------------------------------------------
    ln_trcadv_OFF =  .false.  !  No passive tracer advection
@@ -217,19 +194,6 @@
    rn_trcfac(10) = 1.25e+02 !   8.333333e+01   !  ( 1e3 / 12
    rn_trcfac(14) = 6.25e-03 !   4.166667e-03   !  ( 1e3 / 12 * 5e-5 )
    rn_trcfac(23) = 7.834821e+02 !    5.223214e+02   !  (  1e3 / 14 * 7.3125 )
-/
-!----------------------------------------------------------------------
-&namtrc_bdy      !   Setup of tracer boundary conditions
-!-----------------------------------------------------------------------
-   cn_trc_dflt   = 'frs', 'frs'      !  OBC applied by default to all tracers
-   cn_trc        = 'frs', 'frs'    !  Boundary conditions used for tracers with data files (selected in namtrc)
-
-   nn_trcdmp_bdy = 0, 0      !  Use damping timescales defined in nambdy of namelist
-                             !  = 0 NO damping of tracers at open boudaries
-                             !  = 1 Only for tracers forced with external data
-                             !  = 2 Damping applied to all tracers
-
-   ln_zintobc = .false. , .false.    ! OBC data requires (T) a vertical interpolation
 /
 !-----------------------------------------------------------------------
 &namtrc_ais      !  Representation of Antarctic Ice Sheet tracers supply
